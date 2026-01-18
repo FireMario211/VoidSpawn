@@ -1,0 +1,15 @@
+{
+  "Group": "Firee",
+  "Name": "VoidSpawn",
+  "Version": "1.0.0",
+  "Description": "Teleports the player to the world spawn when they fall to the void.",
+  "Main": "dev.firee.VoidSpawn",
+  "Authors": [
+    {
+      "Name": "Firee",
+      "Url": "https://github.com/FireMario211"
+    }
+  ],
+  "Website": "https://www.curseforge.com/hytale/mods/voidspawn",
+  "ServerVersion": "*"
+}
